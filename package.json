@@ -1,0 +1,10 @@
+{
+  "name": "gabriels-intern",
+  "version": "1.0.0",
+  "description": "Gabriel's Intern — AI-powered sacred texts oracle using Groq + sacred-texts.com",
+  "dependencies": {
+    "groq-sdk": "^0.12.0",
+    "node-fetch": "^2.7.0",
+    "cheerio": "^1.0.0"
+  }
+}
