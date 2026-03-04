@@ -2,9 +2,9 @@
 
 **The Weight of Every Word Ever Written**
 
-An AI-powered sacred texts oracle that searches and retrieves wisdom from [sacred-texts.com](https://www.sacred-texts.com) — the internet's largest archive of religious, mythological, and esoteric texts.
+An AI-powered sacred texts oracle that searches and retrieves wisdom from [sacred-texts.com](https://www.sacred-texts.com) the internet's archive of religious and esoteric texts.
 
-Covers **24 traditions**: Bible, Quran, Hinduism, Buddhism, Taoism, Egyptian, Gnostic, Kabbalah, Zoroastrian, Norse, Greek, Celtic, Freemasonry, Alchemy, Native American, African, Pacific/Oceanic, Shinto, Jainism, Sikhism, Confucianism, Bahá'í, Sumerian/Babylonian — and all traditions combined.
+Covers 24 traditions: Bible, Quran, Hinduism, Buddhism, Taoism, Egyptian, Gnostic, Kabbalah, Zoroastrian, Norse, Greek, Celtic, Freemasonry, Alchemy, Native American, African, Pacific/Oceanic, Shinto, Jainism, Sikhism, Confucianism, Bahá'í, Sumerian/Babylonian — and all traditions combined.
 
 ## How It Works
 
@@ -12,8 +12,9 @@ Covers **24 traditions**: Bible, Quran, Hinduism, Buddhism, Taoism, Egyptian, Gn
 2. The serverless function **scrapes sacred-texts.com** for relevant pages
 3. Scraped content is sent as context to **Groq's LLaMA 3.3 70B** model
 4. The AI responds with authoritative answers, citing specific texts and URLs
-
-**Cost: $0** — Groq's free tier provides 14,400+ requests/day.
+5. Send up gratitude for me and you and all of us
+   
+**Cost: $0, Groq's free tier provides 14,400+ requests/day.
 
 ---
 
