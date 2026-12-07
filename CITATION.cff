@@ -9,6 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-07
 license: MIT
+doi: 10.5281/zenodo.24957644
 url: "https://gabrielsintern.netlify.app/"
 repository-code: "https://github.com/RyanGautreaux/akashieksrecords"
 abstract: "Answers questions about 24 religious and esoteric traditions by retrieving passages from sacred-texts.com and passing them to a Groq-hosted language model, which replies with citations to the source pages."

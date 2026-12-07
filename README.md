@@ -1,5 +1,7 @@
 # ✦ Gabriel's Intern
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957644.svg)](https://doi.org/10.5281/zenodo.24957644)
+
 **The Weight of Every Word Ever Written**
 
 **Live app:** https://gabrielsintern.netlify.app
@@ -81,3 +83,7 @@ gabriels-intern/
 ## License
 
 MIT. See `LICENSE`. The texts the app retrieves come from sacred-texts.com and are not part of this repository.
+
+## Citation
+
+Gautreaux, R. J. (2026). *Gabriel's Intern: A question-answering archive of the world's sacred texts* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24957644
