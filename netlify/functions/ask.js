@@ -464,10 +464,12 @@ Use the retrieved texts above as your primary source. Cite them. Quote them. Dir
     // Call Groq
     const groq = new Groq({ apiKey });
     const completion = await groq.chat.completions.create({
-      model: "llama-3.3-70b-versatile",
+      model: "openai/gpt-oss-120b",
+      reasoning_effort: "low",
+      include_reasoning: false,
       messages: groqMessages,
       temperature: 0.7,
-      max_tokens: 1500,
+      max_tokens: 2000,
       top_p: 0.9,
     });
 
