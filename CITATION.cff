@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Gabriel's Intern: A question-answering archive of the world's sacred texts"
+type: software
+authors:
+  - family-names: Gautreaux
+    given-names: Ryan J.
+    orcid: "https://orcid.org/0000-0002-2804-4668"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+url: "https://gabrielsintern.netlify.app/"
+repository-code: "https://github.com/RyanGautreaux/akashieksrecords"
+abstract: "Answers questions about 24 religious and esoteric traditions by retrieving passages from sacred-texts.com and passing them to a Groq-hosted language model, which replies with citations to the source pages."
+keywords:
+  - religious studies
+  - sacred texts
+  - digital humanities
+  - question answering
+  - retrieval-augmented generation

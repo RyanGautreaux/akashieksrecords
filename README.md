@@ -2,6 +2,8 @@
 
 **The Weight of Every Word Ever Written**
 
+**Live app:** https://gabrielsintern.netlify.app
+
 An AI-powered sacred texts oracle that searches and retrieves wisdom from [sacred-texts.com](https://www.sacred-texts.com) the internet's archive of religious and esoteric texts.
 
 Covers 24 traditions: Bible, Quran, Hinduism, Buddhism, Taoism, Egyptian, Gnostic, Kabbalah, Zoroastrian, Norse, Greek, Celtic, Freemasonry, Alchemy, Native American, African, Pacific/Oceanic, Shinto, Jainism, Sikhism, Confucianism, Bahá'í, Sumerian/Babylonian — and all traditions combined.
@@ -10,11 +12,11 @@ Covers 24 traditions: Bible, Quran, Hinduism, Buddhism, Taoism, Egyptian, Gnosti
 
 1. You ask a question about any sacred tradition
 2. The serverless function **scrapes sacred-texts.com** for relevant pages
-3. Scraped content is sent as context to **Groq's LLaMA 3.3 70B** model
+3. Scraped content is sent as context to a Groq-hosted open-weight language model
 4. The AI responds with authoritative answers, citing specific texts and URLs
 5. Send up gratitude for me and you and all of us
    
-**Cost: $0, Groq's free tier provides 14,400+ requests/day.
+**Cost:** $0 on Groq's and Netlify's free tiers.
 
 ---
 
@@ -60,7 +62,7 @@ gabriels-intern/
 
 | Component | Technology |
 |-----------|-----------|
-| **AI Model** | Groq LLaMA 3.3 70B (free tier) |
+| **AI Model** | Groq-hosted open-weight model (free tier) |
 | **Scraping** | Cheerio + node-fetch |
 | **Hosting** | Netlify (free tier) |
 | **Frontend** | Vanilla HTML/CSS/JS |
@@ -75,3 +77,7 @@ gabriels-intern/
 ---
 
 *"Every hymn, every sutra, every tablet, every revelation — I have read them all."*
+
+## License
+
+MIT. See `LICENSE`. The texts the app retrieves come from sacred-texts.com and are not part of this repository.
